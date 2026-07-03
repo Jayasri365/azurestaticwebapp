@@ -1,0 +1,1 @@
+This project is a frontend web application built using HTML, CSS, and JavaScript. It demonstrates responsive web design, modern UI principles, and interactive functionality to provide a smooth user experience. The project is lightweight, easy to understand, and serves as a foundation for learning or further development.
